@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Operator Profile Merge</title>
+    <style>
+        :root {
+            --bg: #f4f7f6;
+            --card: #ffffff;
+            --primary: #4f46e5;
+            --text: #1f2937;
+        }
+
+        body { font-family: 'Inter', sans-serif; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
+        
+        .container { text-align: center; }
+        
+        .profile-card {
+            background: var(--card);
+            width: 320px;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .avatar {
+            width: 80px; height: 80px;
+            background: #e5e7eb;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 2rem;
+        }
+
+        h2 { margin: 0.5rem 0; color: var(--text); }
+        .info { color: #6b7280; margin-bottom: 0.5rem; font-size: 0.9rem; }
+        
+        .status-pill {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: #e0e7ff;
+            color: #4338ca;
+            margin-top: 10px;
+        }
+
+        .controls { margin-top: 2rem; }
+        
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(79, 70, 229, 0.2);
+        }
+
+        button:hover { transform: translateY(-2px); box-shadow: 0 6px 12px rgba(79, 70, 229, 0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="profile-card" id="card">
+        <div class="avatar" id="avatar">👤</div>
+        <h2 id="username">New User</h2>
+        <div class="info" id="theme">Theme: light</div>
+        <div class="info" id="privacy">Privacy: private</div>
+        <div class="status-pill" id="notifs">Notifications: Off</div>
+    </div>
+
+    <div class="controls">
+        <button onclick="mergeProfile()">Apply User Settings (Spread)</button>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
